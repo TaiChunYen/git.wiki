@@ -12,6 +12,6 @@
 
 使用 3-rd party library 來讀取 CSV 檔(用maven引入3-rd party library)
 
-將讀進的資料輸出成 excel 檔(xls、xlsx 不限)
+將讀進的資料輸出成 excel 檔(xls、xlsx 不限)(Apache POI)
 
 使用 logger, try-with-resources 或是 Java 8 新的特色等等

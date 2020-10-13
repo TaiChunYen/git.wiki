@@ -10,7 +10,7 @@
 
 是否有 named parameter 以及 prepared  statement 來 insert data(NamedParameterJdbcTemplate 投影片82)
 
-使用 3-rd party library 來讀取 CSV 檔
+使用 3-rd party library 來讀取 CSV 檔(用maven引入3-rd party library)
 
 將讀進的資料輸出成 excel 檔(xls、xlsx 不限)
 

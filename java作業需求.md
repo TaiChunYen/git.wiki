@@ -8,7 +8,7 @@
 
 程式執行結果是否正確
 
-是否有 named parameter 以及 prepared  statement 來 insert data
+是否有 named parameter 以及 prepared  statement 來 insert data(NamedParameterJdbcTemplate 投影片82)
 
 使用 3-rd party library 來讀取 CSV 檔
 

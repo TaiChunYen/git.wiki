@@ -7,4 +7,7 @@ static:
 相對於 instance method/variable 需要 new 才會有實體物件, 靜態不需要 new 就有, 但也表示總共只有一個實體。
 static 不能 call instance, 反之可以
 
+eclipse:
+eclipse getter setter:對參數自動生成get和set function。右鍵選擇Source -> Generate Getters and Setters
+
 

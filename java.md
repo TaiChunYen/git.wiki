@@ -11,6 +11,15 @@ eclipse:
 eclipse getter setter:對參數自動生成get和set function。右鍵選擇Source -> Generate Getters and Setters
 
 Java8:  
-stream
+stream  
+
+declare logger:  
+private static final Logger S_LOGGER  
+Why:  
+private - so that no other class can hijack your logger  
+static - so there is only one logger instance per class, also avoiding attempts to serialize loggers  
+final - no need to change the logger over the lifetime of the class  
+
+
 
 
